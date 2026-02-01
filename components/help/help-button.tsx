@@ -69,12 +69,12 @@ export function HelpButton() {
           </DialogHeader>
 
           <div className="overflow-y-auto flex-1 -mx-6 px-6 space-y-4 py-4">
-            <div className="rounded-lg bg-gradient-to-br from-orange-50 to-amber-50 border border-orange-200 p-5 space-y-3">
-              <h3 className="font-semibold text-orange-900 flex items-center gap-2">
+            <div className="rounded-lg bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-950/40 dark:to-amber-950/40 border border-orange-200 dark:border-orange-800 p-5 space-y-3">
+              <h3 className="font-semibold text-orange-900 dark:text-orange-100 flex items-center gap-2">
                 <Sparkles className="h-4 w-4" />
                 Your AI Toolkit
               </h3>
-              <p className="text-sm text-orange-800">
+              <p className="text-sm text-orange-800 dark:text-orange-200">
                 These are the AI tools your team uses daily to create content,
                 analyze data, write documents, and design materials. This
                 launcher gives you one-click access to all of them.
